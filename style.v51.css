@@ -19,6 +19,7 @@ section{position:fixed;inset:0;opacity:0;visibility:hidden;pointer-events:none;t
 .schild-back-berge{left:48%;top:38%;width:17%}
 .schild-hs .lbl{display:none}
 @keyframes breathe{from{scale:1.0}to{scale:1.045}}
+@media (hover:hover) and (pointer:fine){#stageA,.stage-view{animation:none}}
 #stageA .glow{position:absolute;left:24%;top:30%;width:16%;height:50%;background:radial-gradient(closest-side,rgba(255,196,110,.55),rgba(255,170,80,0));mix-blend-mode:screen;opacity:.45;animation:flicker 4s ease-in-out infinite;pointer-events:none}
 @keyframes flicker{0%,100%{opacity:.4}50%{opacity:.6}}
 .tuer{position:absolute;left:28.906%;top:38.61%;width:5.781%;height:32.22%;transform-origin:0 50%;transform:perspective(900px) rotateY(0deg);transition:transform 1.6s cubic-bezier(.5,0,.2,1);pointer-events:none}
