@@ -283,3 +283,4 @@ body.photo-fjord #fjord,body.photo-berge #berge{opacity:1;visibility:visible;poi
 .pack-drohne{position:absolute;left:23.57%;top:72.41%;width:6.62%;height:17.59%;pointer-events:none;user-select:none;-webkit-user-select:none;z-index:2}
 
 .hs[data-drawer="drohnenvideos"]{z-index:3}
+.hs.drw[data-drawer="drohnenvideos"] .lbl{top:auto;bottom:calc(100% + 4px);transform:translateX(-50%);width:max-content;max-width:none}
