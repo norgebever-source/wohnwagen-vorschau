@@ -159,7 +159,8 @@ schublade:{title:'Schubladen',render(el){
     <li><b>🧭 Norgeskart</b> – <a href="https://www.norgeskart.no/" target="_blank" rel="noopener">norgeskart.no</a><br>🗺️ Offizielle norwegische Karte von Kartverket – mit Topokarten &amp; Wanderwegen</li></ul></div></div></div>
   <div class="drawer open" data-k="fotos"><button>Fotokiste<small>${prints.length} Abzüge aus allen Galerien</small></button><div class="in"><div><div class="prints">
     ${prints.map((p,i)=>`<button data-i="${i}" style="transform:rotate(${((i*37)%11)-5}deg)"><img loading="lazy" src="${W(p.src,300)}" alt=""><span>${esc(p.t)}</span></button>`).join('')}
-  </div></div></div></div></div>`));
+  </div></div></div></div>
+  <div class="drawer" data-k="drohnenvideos"><button>Drohnenvideos</button><div class="in"><div></div></div></div></div>`));
   $$('.drawer>button',el).forEach(b=>b.onclick=()=>{const d=b.parentNode;d.classList.toggle('open');sfx('drawer');
     if(d.classList.contains('open'))$$('iframe[data-src]',d).forEach(f=>{f.src=f.dataset.src;f.removeAttribute('data-src')});
     else $$('iframe',d).forEach(f=>{const u=f.getAttribute('src')||'';if(u&&u!=='about:blank'){f.dataset.src=u;f.src='about:blank'}})});

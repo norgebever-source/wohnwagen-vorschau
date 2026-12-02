@@ -279,3 +279,5 @@ body.photo-fjord #fjord,body.photo-berge #berge{opacity:1;visibility:visible;poi
 /* About-Seite: Foto wie auf dem Blog, 175px, nach dem Text */
 .about-photo{margin:16px 0 0;padding:0}
 .about-photo img{display:block;width:175px;height:auto;cursor:pointer}
+/* Paket DJI Mini 4K im Fach unter dem TV */
+.pack-drohne{position:absolute;left:23.57%;top:72.41%;width:6.62%;height:17.59%;pointer-events:none;user-select:none;-webkit-user-select:none;z-index:2}
